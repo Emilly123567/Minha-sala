@@ -1,10 +1,9 @@
 {
-  "name": "digital-life-simulator-servidor",
-  "version": "0.11.0",
-  "description": "Servidor do multiplayer do Digital Life Simulator (WebSocket sem dependências).",
+  "name": "td-dice6-servidor",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Servidor do TD Dice6: entrega o jogo, junta os jogadores em salas e passa o chat",
   "main": "server.js",
   "scripts": { "start": "node server.js" },
-  "engines": { "node": ">=18" },
-  "license": "UNLICENSED",
-  "private": true
+  "engines": { "node": ">=18" }
 }
